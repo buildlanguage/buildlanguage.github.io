@@ -1,7 +1,7 @@
 {
   "name": "Ductor",
   "short_name": "Ductor",
-  "description": "Ductor is a free app for learning languages, online or offline.",
+  "description": "Ductor is an agentic learning platform. It's free, and works online or offline.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
