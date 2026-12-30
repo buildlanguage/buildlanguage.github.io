@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Ductor">
+  <rect width="100" height="100" rx="23" fill="#5e48c8"/>
+  <g transform="translate(50 50) scale(.86) translate(-48.5 -51)">
+  <path stroke="#fff" fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M23 56V20H46A30 30 0 0 1 46 80H45"/>
+  <circle cx="23" cy="80" r="9" fill="#f9ad26"/>
+  </g>
+</svg>

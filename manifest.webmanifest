@@ -1,0 +1,21 @@
+{
+  "name": "Ductor",
+  "short_name": "Ductor",
+  "description": "Ductor is a free app for learning languages, online or offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5e48c8",
+  "theme_color": "#5e48c8",
+  "icons": [
+    { "src": "logo/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "logo/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "logo/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
